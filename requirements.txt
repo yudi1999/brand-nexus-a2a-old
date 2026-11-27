@@ -1,0 +1,8 @@
+# Core Framework: Zero external dependencies required (Uses Python 3.10+ stdlib)
+
+# Development & Testing (Optional)
+pytest>=8.0.0
+ruff>=0.4.0
+
+# Optional Visual Enhancements (Optional)
+rich>=13.7.0

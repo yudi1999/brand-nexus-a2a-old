@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brand-nexus-a2a"
+version = "1.0.0"
+description = "Heterogeneous Agent-to-Agent (A2A) Brand Management & Orchestration Framework"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Yudi Pratama & ZAVIER"}
+]
+keywords = [
+    "multi-agent",
+    "a2a",
+    "agent-to-agent",
+    "brand-management",
+    "ollama",
+    "openrouter",
+    "deepseek",
+    "claude",
+    "autonomous-agents"
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+
+[project.scripts]
+brand-nexus = "main:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
